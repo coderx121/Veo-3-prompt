@@ -10,7 +10,7 @@ This document showcases a curated collection of videos generated using Veo3. Eac
 - **Prompt:** "Generate 1 VLog using Veo3, consisting of 4 clips. Protagonist: The star is a large, fluffy white yeti who lives in a snowy forest. His personality is a hilarious mix of sarcastic, emotionally unstable, and overly dramatic, but he's ultimately lovable."
 - **Video:** 
 
-https://github.com/user-attachments/assets/ef277203-5228-4ee4-8c1e-01cfac23741c
+https://github.com/coderx121/Veo-3-prompt
 
 
 
@@ -22,7 +22,7 @@ As each sound is made, the visuals instantly respond: LEGO characters jump into 
 The video is fast-paced, playful, and visually rich, like a blend between The LEGO Movie and next-gen AI storytelling. The sound-to-visual sync creates a magical, toy-driven universe where imagination controls reality."
 - **Video:** 
 
-https://github.com/user-attachments/assets/fe766022-6c82-4c01-8c88-fa46e573a324
+https://github.com/coderx121/Veo-3-prompt
 
 
 ---
@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/fe766022-6c82-4c01-8c88-fa46e573a324
 - **Prompt:** "a man doing stand up comedy in a small venue tells a joke (include the joke in the dialogue)"
 - **Video:** 
 
-https://github.com/user-attachments/assets/94932749-cf4c-4b8c-a6f5-4b0165aac0be
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/94932749-cf4c-4b8c-a6f5-4b0165aac0be
 The video is fast-paced, playful, and visually rich, like a blend between The LEGO Movie and next-gen AI storytelling. The sound-to-visual sync creates a magical, toy-driven universe where imagination controls reality."
 - **Video:** 
 
-https://github.com/user-attachments/assets/15742a7b-2b50-4d4d-b99d-63e75e8fc086
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -51,8 +51,7 @@ https://github.com/user-attachments/assets/15742a7b-2b50-4d4d-b99d-63e75e8fc086
 - **Source:** [@nmatares](https://x.com/nmatares/status/1924931844879134804)
 - **Prompt:** "The camera follows a dachshund running through a living room and out of an open front door and onto a porch. It stands on the top stair overlooking the neighborhood as an ice cream truck drives by."
 - **Video:** 
-
-https://github.com/user-attachments/assets/571ce7d9-28b1-475c-8a4b-a725a10dfa83
+https://github.com/coderx121/Veo-3-prompt
 
 
 ---
@@ -62,8 +61,7 @@ https://github.com/user-attachments/assets/571ce7d9-28b1-475c-8a4b-a725a10dfa83
 - **Source:** [@skirano](https://x.com/skirano/status/1924957061969834382)
 - **Prompt:** "Pythagoras explaining his theorem, in ancient Greece"
 - **Video:** 
-
-https://github.com/user-attachments/assets/fc1a76f9-6d43-44c9-a458-69489a1b1bbe
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -73,8 +71,7 @@ https://github.com/user-attachments/assets/fc1a76f9-6d43-44c9-a458-69489a1b1bbe
 - **Prompt:** "a video with dialogue of two muffins while baking in an over, the first muffin says "I can't believe this Veo 3 thing can do dialogue now!", the second muffin says "AAAAH, a talking muffin!""
 - **Video:** 
 
-
-https://github.com/user-attachments/assets/3bd64177-c3ca-4fc4-aaf6-b04449ce7479
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -83,8 +80,7 @@ https://github.com/user-attachments/assets/3bd64177-c3ca-4fc4-aaf6-b04449ce7479
 - **Source:** [@ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO/status/1925052387552829876)
 - **Prompt:** "A high-energy rap battle between Isaac Newton and Albert Einstein on a futuristic sci-fi stage. The camera alternates between close-ups and dramatic wide shots as they diss each other with sharp lyrics. Newton, in a classic 17th-century outfit, raps with a British accent about gravity and apples. Einstein, with wild hair and a German accent, fires back about relativity and space-time. Their lip-sync is perfectly timed to the beat, and their facial expressions are intense and animated. The background pulses with neon lights and holographic equations, reacting to the rhythm. The crowd of AI-generated scientists cheers them on in sync with the music. It feels like a rap battle from another dimension."
 - **Video:** 
-
-https://github.com/user-attachments/assets/a7971f81-cce6-41bc-83c3-0591443ef40f
+https://github.com/coderx121/Veo-3-prompt
 
 
 ---
@@ -95,8 +91,7 @@ https://github.com/user-attachments/assets/a7971f81-cce6-41bc-83c3-0591443ef40f
 - **Prompt:** "Streamer getting a victory royale with just his pickaxe"
 - **Video:** 
 
-
-https://github.com/user-attachments/assets/87d701ca-05ce-472a-879e-ded30e0a3818
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -106,8 +101,7 @@ https://github.com/user-attachments/assets/87d701ca-05ce-472a-879e-ded30e0a3818
 - **Prompt:** "A man is running through a beautiful summer park at dawn, he is out of breath, he slows and stops, looks at the camera and says, while panting, "Run AI with an API. Use Replicate", then he carries on running. Then "Replicate" text fades into view at the end"
 - **Video:** 
 
-
-https://github.com/user-attachments/assets/499d3a54-dfa1-41db-a089-93b842844c4c
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -116,8 +110,7 @@ https://github.com/user-attachments/assets/499d3a54-dfa1-41db-a089-93b842844c4c
 - **Prompt:** Cinematic action shot of a man running through a dystopian city, as he shoots hordes of zombies. Action shot, high speed.  He yells “ah!! eat led zombie scum!!” 
 - **Video:** 
 
-
-https://github.com/user-attachments/assets/6353904a-a206-4790-8054-69df9eeddfe9
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -125,9 +118,7 @@ https://github.com/user-attachments/assets/6353904a-a206-4790-8054-69df9eeddfe9
 - **Source:** [@blizaine](https://x.com/blizaine/status/1924915411876720907)
 - **Prompt:**  A Pixar style animation with two characters. A male chunk of dirt creature standing with a female fireball creature. The male dirt guy say “wow! You’re hot today!” The female says back “then why do you treat me like dirt?”
 - **Video:** 
-
-
-https://github.com/user-attachments/assets/5c67ec2c-b8cf-4f1c-bdfc-3f933291cc79
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -136,8 +127,7 @@ https://github.com/user-attachments/assets/5c67ec2c-b8cf-4f1c-bdfc-3f933291cc79
 - **Prompt:**  an opera singer singing on stage.
 - **Video:** 
 
-
-https://github.com/user-attachments/assets/58274824-a51a-4f35-b176-1d766defeaaf
+https://github.com/coderx121/Veo-3-prompt
 
 ---
 
@@ -148,8 +138,7 @@ The music directly drives their movement, with every bass hit triggering exagger
 The environment is full of urban flavor: graffiti walls, flashing lights, and a crowd of other animals cheering wildly. It’s hilarious, dynamic, and full of dance battle energy—like Step Up, but with koalas.
 - **Video:** 
 
-
-https://github.com/user-attachments/assets/fbdb0cc3-38d2-4a7d-8577-50c737b213e9
+https://github.com/coderx121/Veo-3-prompt
 
 
 ---
@@ -159,9 +148,7 @@ https://github.com/user-attachments/assets/fbdb0cc3-38d2-4a7d-8577-50c737b213e9
 - **Prompt:**  a giraffe pulls a wheelie on a dirt bike in the streets of NYC
 - **Video:** 
 
-
-
-https://github.com/user-attachments/assets/8641851e-9a97-447c-9196-22ca25b57a51
+https://github.com/coderx121/Veo-3-prompt
 
 
 ---
@@ -171,8 +158,7 @@ https://github.com/user-attachments/assets/8641851e-9a97-447c-9196-22ca25b57a51
 - **Prompt:**  A college professor doing a class on Gen Z slang and the video pans over to all the boomers taking notes and seeming super interested
 - **Video:** 
 
-
-https://github.com/user-attachments/assets/ce389508-3aea-4f3f-81af-295649af6509
+https://github.com/coderx121/Veo-3-prompt
 
 
 ---
@@ -181,8 +167,7 @@ https://github.com/user-attachments/assets/ce389508-3aea-4f3f-81af-295649af6509
 - **Source:** [@venturetwins](https://x.com/venturetwins/status/1925046014689608146)
 - **Prompt:**  asmr creator typing on a noisy keyboard and then looking up and blowing into the microphone as she talks
 - **Video:** 
-
-https://github.com/user-attachments/assets/4a054607-7a43-4c4f-93f8-e52d11f35fed
+https://github.com/coderx121/Veo-3-prompt
 
 
 
@@ -192,19 +177,12 @@ https://github.com/user-attachments/assets/4a054607-7a43-4c4f-93f8-e52d11f35fed
 - **Source:** [@HashemGhaili](https://x.com/HashemGhaili/status/1925332319604257203)
 - **Prompt:**  
 - **Video:** 
-
-https://github.com/user-attachments/assets/d27a1821-c59d-4b2b-bd6d-6cb08b014832
+https://github.com/coderx121/Veo-3-prompt
 
 
 ---
 
-### Case 19
-- **Source:** [@hq4ai](https://x.com/hq4ai/status/1925499957622067289)
-- **Prompt:**  
-- **Video:**
-- 
 
-https://github.com/user-attachments/assets/62e2a66f-2445-43ca-a7f9-464b88824920
 
 
 
